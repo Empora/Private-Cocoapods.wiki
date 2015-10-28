@@ -1,5 +1,4 @@
-Welcome to the Private-Cocoapods wiki!
-When the new version of the pod is complete :
+When the new version of a pod is complete :
 
 - Update the version number in the podspec in the local folder
 - git tag ‘1.2.3’ (in the pod folder)
